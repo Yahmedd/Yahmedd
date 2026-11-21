@@ -1,46 +1,36 @@
 # Ahmed Mejbri
 
-**Security Engineer | SOC Engineering | Detection Engineering | DevSecOps | Cloud Security**
+**Security Engineer · ISO 27001 GRC & Cyber Risk · Security Engineering & DevSecOps**
 
-Security engineer focused on building and automating security operations, detection workflows, cloud security controls, and secure infrastructure.
+I work on both sides of security: the technical controls, and the governance that proves they work.
 
-My work spans SOC engineering, Infrastructure as Code, DevSecOps, AWS security, incident response, and AI-assisted security compliance.
+## GRC portfolio
 
-## Featured Projects
+### [GRC case study: ISO 27001 maturity, EBIOS RM, continuity plan](https://github.com/Yahmedd/iso27001-maturity-assessment-sample)
+Maturity assessment, EBIOS Risk Manager analysis and business continuity plan for a fictional fintech.
 
-### [SOC-as-Code Platform](https://github.com/Yahmedd/soc-as-code-platform)
-Automated SOC platform integrating Wazuh, Suricata, MISP, TheHive, Cortex, Velociraptor, Terraform, and Ansible.
+`ISO 27001` `EBIOS RM` `ISO 22301` `DORA` `Python`
 
-`SOC Engineering` `Detection Engineering` `Incident Response` `Terraform` `Ansible`
+### [NIS2 & DORA → ISO 27001 mapping](https://github.com/Yahmedd/nis2-dora-iso27001-mapping)
+What an existing ISO 27001 ISMS covers, and what NIS2 and DORA still require.
 
-### [DevSecOps Security Pipeline](https://github.com/Yahmedd/devsecops-security)
-Security-focused CI/CD pipeline with automated testing, SAST, SCA, secret detection, container security, Docker, and AWS integration.
-
-`DevSecOps` `GitHub Actions` `Docker` `Bandit` `Gitleaks` `AWS`
-
-### [AWS Cloud Security Lab](https://github.com/Yahmedd/aws-cloud-security-lab)
-Secure multi-tier AWS environment with VPC segmentation, WAF, GuardDuty, CloudWatch, CloudTrail, HTTPS, ALB, and Auto Scaling.
-
-`AWS` `Cloud Security` `WAF` `IAM` `CloudWatch` `CloudTrail`
+`NIS2` `DORA` `ISO 27001` `GRC`
 
 ### [ISMS RAG Platform](https://github.com/Yahmedd/isms-rag-platform)
-Bilingual RAG platform for querying ISO 27001, NIST CSF, and CIS Controls using ChromaDB, multilingual embeddings, and local LLMs.
+RAG assistant over ISO 27001, NIST CSF and CIS Controls, with an OWASP LLM Top 10 threat model.
 
-`RAG` `ISMS` `ISO 27001` `ChromaDB` `Ollama` `Python`
+`RAG` `ISO 27001` `LLM security` `Python`
 
-### [Network Scanner](https://github.com/Yahmedd/NetworkScanner)
-Python/PySide6 network scanner for host discovery, port and service enumeration, OS fingerprinting, and Nmap NSE scanning.
+## Security engineering
 
-`Python` `Nmap` `Network Security` `PySide6`
+- [DevSecOps Security Pipeline](https://github.com/Yahmedd/devsecops-security): CI/CD security gates (SAST, SCA, secrets, containers)
+- [AWS Cloud Security Lab](https://github.com/Yahmedd/aws-cloud-security-lab): segmented AWS architecture with WAF and monitoring
+- [SOC-as-Code Platform](https://github.com/Yahmedd/soc-as-code-platform): engineering final-year project (IaC + detection)
+- [Network Scanner](https://github.com/Yahmedd/NetworkScanner): Python/Nmap discovery tool
 
-## Core Stack
+## Stack
 
-**Security:** Wazuh · Suricata · TheHive · MISP · Cortex · Velociraptor · MITRE ATT&CK  
-**Cloud & IaC:** AWS · Terraform · Ansible · Docker  
-**DevSecOps:** GitHub Actions · GitLab CI/CD · Bandit · Gitleaks  
-**Systems:** Linux · Windows · Active Directory · Networking  
-**Development:** Python · PowerShell · Bash
-
-## Connect
+**GRC:** ISO 27001 · NIS2 · DORA · EBIOS RM · ISO 22301 · NIST CSF  
+**Engineering:** Linux · AWS · Docker · Terraform · Ansible · GitHub Actions · Python
 
 [LinkedIn](https://www.linkedin.com/in/ahmedmejbri/)
