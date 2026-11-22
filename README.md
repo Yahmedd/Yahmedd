@@ -11,10 +11,10 @@ Maturity assessment, EBIOS Risk Manager analysis and business continuity plan fo
 
 `ISO 27001` `EBIOS RM` `ISO 22301` `DORA` `Python`
 
-### [NIS2 & DORA → ISO 27001 mapping](https://github.com/Yahmedd/nis2-dora-iso27001-mapping)
-What an existing ISO 27001 ISMS covers, and what NIS2 and DORA still require.
+### [NIS2, DORA & SOC 2 → ISO 27001 mapping](https://github.com/Yahmedd/nis2-dora-iso27001-mapping)
+What an existing ISO 27001 ISMS covers, and what NIS2, DORA and SOC 2 still require.
 
-`NIS2` `DORA` `ISO 27001` `GRC`
+`NIS2` `DORA` `SOC 2` `ISO 27001` `GRC`
 
 ### [ISMS RAG Platform](https://github.com/Yahmedd/isms-rag-platform)
 RAG assistant over ISO 27001, NIST CSF and CIS Controls, with an OWASP LLM Top 10 threat model.
@@ -30,7 +30,7 @@ RAG assistant over ISO 27001, NIST CSF and CIS Controls, with an OWASP LLM Top 1
 
 ## Stack
 
-**GRC:** ISO 27001 · NIS2 · DORA · EBIOS RM · ISO 22301 · NIST CSF  
+**GRC:** ISO 27001 · NIS2 · DORA · SOC 2 · EBIOS RM · ISO 22301 · NIST CSF  
 **Engineering:** Linux · AWS · Docker · Terraform · Ansible · GitHub Actions · Python
 
 [LinkedIn](https://www.linkedin.com/in/ahmedmejbri/)
