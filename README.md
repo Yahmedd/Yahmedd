@@ -6,6 +6,11 @@ I work on both sides of security: the technical controls, and the governance tha
 
 ## GRC portfolio
 
+### [Third-party security assessment](https://github.com/Yahmedd/third-party-security-assessment-sample)
+Supplier review for a fictional fintech: tiering, a vendor questionnaire mapped to ISO 27001 and DORA, evidence review and an ISO 27005 risk register.
+
+`TPRM` `DORA` `ISO 27001` `ISO 27005` `PCI DSS` `Python`
+
 ### [GRC case study: ISO 27001 maturity, EBIOS RM, continuity plan](https://github.com/Yahmedd/iso27001-maturity-assessment-sample)
 Maturity assessment, EBIOS Risk Manager analysis and business continuity plan for a fictional fintech.
 
