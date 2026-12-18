@@ -6,20 +6,24 @@ I work on both sides of security: the technical controls, and the governance tha
 
 ## Featured
 
-### [SOC as code + GRC](https://github.com/Yahmedd/soc-as-code-platform)
-SOC lab deployed with Terraform and Ansible (Wazuh, Suricata, MISP, TheHive, Cortex, Velociraptor). Every custom detection is mapped to MITRE ATT&CK, to the ISO 27001:2022 control it supports and to an incident playbook.
 
-`SOC` `Detection engineering` `MITRE ATT&CK` `ISO 27001` `Ansible` `Terraform`
+### [GRC consultant assistant](https://github.com/Yahmedd/grc-consultant-assistant)
+My working tool for consulting: one private workspace per client, ISO 27001 maturity scoring, supplier risk and questionnaire answers.
+
+`GRC` `TPRM` `Python`
+
 
 ### [Security questionnaire agent](https://github.com/Yahmedd/grc-questionnaire-agent)
 Drafts answers to customer security questionnaires from ISO 27001 evidence only and flags weak answers for human review. Tested on held-out questions, with two embedding models compared.
 
 `AI` `RAG` `SOC 2` `ISO 27001` `NIS2` `DORA` `Python`
 
-### [GRC consultant assistant](https://github.com/Yahmedd/grc-consultant-assistant)
-My working tool for consulting: one private workspace per client, ISO 27001 maturity scoring, supplier risk and questionnaire answers.
 
-`GRC` `TPRM` `Python`
+### [SOC as code + GRC](https://github.com/Yahmedd/soc-as-code-platform)
+SOC lab deployed with Terraform and Ansible (Wazuh, Suricata, MISP, TheHive, Cortex, Velociraptor). Every custom detection is mapped to MITRE ATT&CK, to the ISO 27001:2022 control it supports and to an incident playbook.
+
+`SOC` `Detection engineering` `MITRE ATT&CK` `ISO 27001` `Ansible` `Terraform`
+
 
 ## GRC portfolio
 
